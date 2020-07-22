@@ -4,7 +4,7 @@ After the pane open, click on the Simulate Reinstate button.
 
 ![subscriptions](./assets/subscription-view-simulate-reinstate.PNG)
 
-A new modal will appear where you can select the new plan.
+A new modal will appear where you can confirm your operation.
 
 ![subscriptions](./assets/subscription-simulate-reinstate.PNG)
 
