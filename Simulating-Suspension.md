@@ -4,7 +4,7 @@ After the pane open, click on the Simulate Suspend button.
 
 ![subscriptions](./assets/subscription-view-simulate-suspend.PNG)
 
-A new modal will appear where you can select the new plan.
+A new modal will appear where you can confirm the operation.
 
 ![subscriptions](./assets/subscription-simulate-suspend.PNG)
 
