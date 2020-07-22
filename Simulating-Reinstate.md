@@ -13,4 +13,4 @@ After confirming the action, a webhook call will be sent to your SaaS App (in ca
 You are expected re-enable the user access in your SaaS app.
 
 
-* Note that for the Suspend to be available, the subscription needs to be on the Suspended status.
+* Note that for the Reinstate to be available, the subscription needs to be on the Suspended status.
