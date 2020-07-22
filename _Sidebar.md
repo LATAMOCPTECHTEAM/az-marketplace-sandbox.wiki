@@ -8,3 +8,4 @@
 * [Simulating Change Quantity](./Simulating-Change-Quantity)
 * [Simulating Suspension](./Simulating-Suspension)
 * [Simulating Reinstate](./Simulating-Reinstate)
+* [Simulating Unsubscribe](./Simulating-Unsubscribe)
