@@ -6,4 +6,5 @@
 * [Login Token Generation (Configure Account)](./Login-Token-Generation-(Configure-Account))
 * [Simulating Change Plan](./Simulating-Change-Plan)
 * [Simulating Change Quantity](./Simulating-Change-Quantity)
+* [Simulating Suspension] (./Simulating-Suspension)
 
